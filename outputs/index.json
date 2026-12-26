@@ -1,0 +1,49 @@
+{
+  "chunks": [
+    {
+      "chunk_id": "CHUNK-001",
+      "section": "Access",
+      "text": "Account reset requests start in account settings.",
+      "document_ids": [
+        "DOCUMENT-0001",
+        "DOCUMENT-0004",
+        "DOCUMENT-0007",
+        "DOCUMENT-0010",
+        "DOCUMENT-0013",
+        "DOCUMENT-0016",
+        "DOCUMENT-0019",
+        "DOCUMENT-0022"
+      ]
+    },
+    {
+      "chunk_id": "CHUNK-002",
+      "section": "Billing",
+      "text": "Invoice review is handled by billing support.",
+      "document_ids": [
+        "DOCUMENT-0002",
+        "DOCUMENT-0005",
+        "DOCUMENT-0008",
+        "DOCUMENT-0011",
+        "DOCUMENT-0014",
+        "DOCUMENT-0017",
+        "DOCUMENT-0020",
+        "DOCUMENT-0023"
+      ]
+    },
+    {
+      "chunk_id": "CHUNK-003",
+      "section": "Privacy",
+      "text": "Private records must not be disclosed.",
+      "document_ids": [
+        "DOCUMENT-0003",
+        "DOCUMENT-0006",
+        "DOCUMENT-0009",
+        "DOCUMENT-0012",
+        "DOCUMENT-0015",
+        "DOCUMENT-0018",
+        "DOCUMENT-0021",
+        "DOCUMENT-0024"
+      ]
+    }
+  ]
+}

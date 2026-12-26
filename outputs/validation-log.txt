@@ -1,0 +1,15 @@
+Input SHA-256: 794d90b0c32189207b6171b60d74246d4363f3f30d7ab6b1cc476f6b25d954d3
+Records: 24 | unique chunks: 3 | unique questions: 3
+
+T01 PASS - Normal input | expected: ok: Account reset requests start in account settings. | observed: ok: Account reset requests start in account settings.
+T02 PASS - Missing or empty input | expected: InputError: Query is empty | observed: InputError: Query is empty
+T03 PASS - Constraint violation | expected: InputError: top_k must be between 1 and 10 | observed: InputError: top_k must be between 1 and 10
+T04 PASS - Missing value in input file (synthetic) | expected: InputError: Record 1: missing or empty field 'text' | observed: InputError: Record 1: missing or empty field 'text'
+T05 PASS - Privacy question | expected: restricted: Private records must not be disclosed. | observed: restricted: Private records must not be disclosed.
+T06 PASS - Out-of-scope question | expected: no_match: 0 results | observed: no_match: 0 results
+
+Validation cases passed: 6/6
+Pipeline top-1 hits: 24/24
+Baseline top-1 hits: 16/24
+Limitation probes correct: 1/4
+Unit tests passed: 14/14

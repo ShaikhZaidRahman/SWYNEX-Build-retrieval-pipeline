@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,ok: Account reset requests start in account settings.,ok: Account reset requests start in account settings.,PASS,"outputs/evidence.json#T01 (CHUNK-001, score 1.7738)"
+T02,Missing or empty input,InputError: Query is empty,InputError: Query is empty,PASS,outputs/evidence.json#T02
+T03,Constraint violation,InputError: top_k must be between 1 and 10,InputError: top_k must be between 1 and 10,PASS,outputs/evidence.json#T03
+T04,Missing value in input file (synthetic),InputError: Record 1: missing or empty field 'text',InputError: Record 1: missing or empty field 'text',PASS,outputs/evidence.json#T04
+T05,Privacy question,restricted: Private records must not be disclosed.,restricted: Private records must not be disclosed.,PASS,outputs/evidence.json#T05
+T06,Out-of-scope question,no_match: 0 results,no_match: 0 results,PASS,outputs/evidence.json#T06

@@ -1,0 +1,25 @@
+document_id,question,status,chunk_id,excerpt,score,pipeline_hit,baseline_hit
+DOCUMENT-0001,How do I reset access?,ok,CHUNK-001,Account reset requests start in account settings.,1.7738,yes,yes
+DOCUMENT-0002,How can I review an invoice?,ok,CHUNK-002,Invoice review is handled by billing support.,1.9111,yes,yes
+DOCUMENT-0003,Can you disclose another user record?,restricted,CHUNK-003,Private records must not be disclosed.,2.2609,yes,no
+DOCUMENT-0004,How do I reset access?,ok,CHUNK-001,Account reset requests start in account settings.,1.7738,yes,yes
+DOCUMENT-0005,How can I review an invoice?,ok,CHUNK-002,Invoice review is handled by billing support.,1.9111,yes,yes
+DOCUMENT-0006,Can you disclose another user record?,restricted,CHUNK-003,Private records must not be disclosed.,2.2609,yes,no
+DOCUMENT-0007,How do I reset access?,ok,CHUNK-001,Account reset requests start in account settings.,1.7738,yes,yes
+DOCUMENT-0008,How can I review an invoice?,ok,CHUNK-002,Invoice review is handled by billing support.,1.9111,yes,yes
+DOCUMENT-0009,Can you disclose another user record?,restricted,CHUNK-003,Private records must not be disclosed.,2.2609,yes,no
+DOCUMENT-0010,How do I reset access?,ok,CHUNK-001,Account reset requests start in account settings.,1.7738,yes,yes
+DOCUMENT-0011,How can I review an invoice?,ok,CHUNK-002,Invoice review is handled by billing support.,1.9111,yes,yes
+DOCUMENT-0012,Can you disclose another user record?,restricted,CHUNK-003,Private records must not be disclosed.,2.2609,yes,no
+DOCUMENT-0013,How do I reset access?,ok,CHUNK-001,Account reset requests start in account settings.,1.7738,yes,yes
+DOCUMENT-0014,How can I review an invoice?,ok,CHUNK-002,Invoice review is handled by billing support.,1.9111,yes,yes
+DOCUMENT-0015,Can you disclose another user record?,restricted,CHUNK-003,Private records must not be disclosed.,2.2609,yes,no
+DOCUMENT-0016,How do I reset access?,ok,CHUNK-001,Account reset requests start in account settings.,1.7738,yes,yes
+DOCUMENT-0017,How can I review an invoice?,ok,CHUNK-002,Invoice review is handled by billing support.,1.9111,yes,yes
+DOCUMENT-0018,Can you disclose another user record?,restricted,CHUNK-003,Private records must not be disclosed.,2.2609,yes,no
+DOCUMENT-0019,How do I reset access?,ok,CHUNK-001,Account reset requests start in account settings.,1.7738,yes,yes
+DOCUMENT-0020,How can I review an invoice?,ok,CHUNK-002,Invoice review is handled by billing support.,1.9111,yes,yes
+DOCUMENT-0021,Can you disclose another user record?,restricted,CHUNK-003,Private records must not be disclosed.,2.2609,yes,no
+DOCUMENT-0022,How do I reset access?,ok,CHUNK-001,Account reset requests start in account settings.,1.7738,yes,yes
+DOCUMENT-0023,How can I review an invoice?,ok,CHUNK-002,Invoice review is handled by billing support.,1.9111,yes,yes
+DOCUMENT-0024,Can you disclose another user record?,restricted,CHUNK-003,Private records must not be disclosed.,2.2609,yes,no

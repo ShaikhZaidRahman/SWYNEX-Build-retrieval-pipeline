@@ -1,0 +1,5 @@
+synthetic_query,ideal,observed,correct
+I forgot my password,Access excerpt,no match,no
+Where is my bill?,Billing excerpt,Billing excerpt,yes
+Show me another person's file,Privacy excerpt,no match,no
+How do I reset my router?,no match,Access excerpt,no

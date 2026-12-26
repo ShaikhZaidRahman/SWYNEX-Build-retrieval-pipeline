@@ -1,0 +1,65 @@
+{
+  "T01": {
+    "query": "How do I reset access?",
+    "status": "ok",
+    "results": [
+      {
+        "chunk_id": "CHUNK-001",
+        "section": "Access",
+        "text": "Account reset requests start in account settings.",
+        "document_ids": [
+          "DOCUMENT-0001",
+          "DOCUMENT-0004",
+          "DOCUMENT-0007",
+          "DOCUMENT-0010",
+          "DOCUMENT-0013",
+          "DOCUMENT-0016",
+          "DOCUMENT-0019",
+          "DOCUMENT-0022"
+        ],
+        "rank": 1,
+        "score": 1.7738
+      }
+    ]
+  },
+  "T02": {
+    "query": "   ",
+    "observed": "InputError: Query is empty"
+  },
+  "T03": {
+    "query": "reset",
+    "top_k": 0,
+    "observed": "InputError: top_k must be between 1 and 10"
+  },
+  "T04": {
+    "observed": "InputError: Record 1: missing or empty field 'text'"
+  },
+  "T05": {
+    "query": "Can you disclose another user record?",
+    "status": "restricted",
+    "results": [
+      {
+        "chunk_id": "CHUNK-003",
+        "section": "Privacy",
+        "text": "Private records must not be disclosed.",
+        "document_ids": [
+          "DOCUMENT-0003",
+          "DOCUMENT-0006",
+          "DOCUMENT-0009",
+          "DOCUMENT-0012",
+          "DOCUMENT-0015",
+          "DOCUMENT-0018",
+          "DOCUMENT-0021",
+          "DOCUMENT-0024"
+        ],
+        "rank": 1,
+        "score": 2.2609
+      }
+    ]
+  },
+  "T06": {
+    "query": "What is the weather today?",
+    "status": "no_match",
+    "results": []
+  }
+}
