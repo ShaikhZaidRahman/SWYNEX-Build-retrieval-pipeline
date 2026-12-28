@@ -75,3 +75,15 @@ is no held-out test set. It shows the pipeline works on the practice case, not g
 | Tools, steps, assumptions, limitations | This file and `DECISIONS.md` |
 | Synthetic data labelled; no credentials or real records | `data/README.md` |
 | Changes to original input | None; the files in `data/` are unmodified copies |
+
+## What I learned
+
+- **Retrieval comes before answering.** An assistant can only answer well if the right text is found first.
+- **Simple methods are a good starting point.** BM25 needs no API keys or downloads, and every score can be explained.
+- **Labels must stay out of the index.** Indexing the questions or expected answers would leak answers and inflate the results.
+- **Bad input should be rejected clearly.** Testing showed that a row with an unquoted comma was silently cut short, so I fixed it.
+- **A perfect score needs context.** 24/24 looks strong, but the data has only 3 distinct questions.
+- **Keyword search has limits.** It misses paraphrases such as "I forgot my password" and can match on a single shared word.
+- **Reproducibility takes care.** Keeping timestamps out of output files and fixing line endings let the results match across Linux and Windows.
+
+Next, I would test with more varied questions, then compare a relevance threshold and embedding search with this version.
